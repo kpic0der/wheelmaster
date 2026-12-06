@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти — WheelMaster</title>
+</head>
+<body>
+
+    <header>
+        <a href="index.html">
+            <img src="images/logo.jpg" alt="Логотип сервісу WheelMaster" width="50">
+            <span>WheelMaster</span>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="booking.html">Калькулятор та запис</a></li>
+                <li><a href="contacts.html">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Контакти станції шиномонтажу</h1>
+
+        <section>
+            <h2>Як нас знайти</h2>
+            <p><strong>Адреса:</strong> м. Київ, вул. Широка, 10</p>
+            <p><strong>Графік роботи:</strong> Пн–Сб: 09:00 – 19:00, Нд: вихідний</p>
+            <p><strong>Телефон для запису:</strong> <a href="tel:+380671234567">+38 (067) 123-45-67</a></p>
+            <p><strong>Електронна пошта:</strong> <a href="mailto:info@wheelmaster.ua">info@wheelmaster.ua</a></p>
+        </section>
+
+        <section>
+            <h2>Схема проїзду</h2>
+            <img src="images/map.png" alt="Карта проїзду до станції WheelMaster за адресою м. Київ, вул. Широка, 10" width="500">
+        </section>
+
+        <section>
+            <h2>Зворотний зв'язок</h2>
+            <p>Маєте запитання? Напишіть нам, і адміністратор зв'яжеться з вами.</p>
+            <form id="feedback-form" action="#" method="post">
+                <p>
+                    <label for="feedback-name">Ваше ім'я:</label><br>
+                    <input type="text" id="feedback-name" name="feedback-name" required>
+                </p>
+                <p>
+                    <label for="feedback-email">Ваш Email:</label><br>
+                    <input type="email" id="feedback-email" name="feedback-email" required>
+                </p>
+                <p>
+                    <label for="feedback-message">Повідомлення:</label><br>
+                    <textarea id="feedback-message" name="feedback-message" rows="4" cols="40" required></textarea>
+                </p>
+                <button type="submit">Відправити</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 WheelMaster. Усі права захищено.</p>
+        <nav>
+            <a href="index.html">Головна</a> |
+            <a href="booking.html">Калькулятор та запис</a> |
+            <a href="contacts.html">Контакти</a>
+        </nav>
+    </footer>
+
+</body>
+</html>
