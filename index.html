@@ -4,83 +4,103 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>WheelMaster — Шиномонтаж та автосервіс у Києві</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <header>
-        <a href="index.html">
-            <img src="images/logo.jpg" alt="Логотип сервісу WheelMaster" width="50">
-            <span>WheelMaster</span>
-        </a>
-        <nav>
-            <ul>
-                <li><a href="index.html">Головна</a></li>
-                <li><a href="booking.html">Калькулятор та запис</a></li>
-                <li><a href="contacts.html">Контакти</a></li>
-            </ul>
-        </nav>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <img src="images/logo.jpg" alt="Логотип сервісу WheelMaster" width="40">
+                <span>WheelMaster</span>
+            </a>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="burger-btn">&#9776;</label>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Головна</a></li>
+                    <li><a href="booking.html">Калькулятор та запис</a></li>
+                    <li><a href="contacts.html">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <section>
+    <main class="container">
+        <section class="hero">
             <h1>Ваші шини. Наш спокій. Безпека на дорозі.</h1>
             <p>Швидкий та професійний шиномонтаж у Києві без черг. Прозорі ціни, сучасне обладнання та онлайн-розрахунок вартості за 1 хвилину.</p>
-            <p><a href="booking.html">Записатися онлайн</a></p>
+            <a href="booking.html" class="btn">Записатися онлайн</a>
         </section>
 
         <section>
             <h2>Чому обирають WheelMaster</h2>
-            <ul>
-                <li><strong>Швидкий сервіс:</strong> повна заміна гуми займає від 25 хвилин.</li>
-                <li><strong>Гарантія якості:</strong> точне комп'ютерне балансування кожного колеса.</li>
-                <li><strong>Доступні ціни:</strong> фіксований прайс без прихованих доплат на місці.</li>
+            <ul class="features-list">
+                <li class="card">
+                    <h3>Швидкий сервіс</h3>
+                    <p>Повна заміна гуми займає від 25 хвилин завдяки сучасному обладнанню.</p>
+                </li>
+                <li class="card">
+                    <h3>Гарантія якості</h3>
+                    <p>Точне комп'ютерне балансування кожного колеса на відкаліброваних стендах.</p>
+                </li>
+                <li class="card">
+                    <h3>Доступні ціни</h3>
+                    <p>Фіксований прайс без прихованих доплат на місці після завершення робіт.</p>
+                </li>
             </ul>
         </section>
 
         <section>
             <h2>Прайс-лист на основні послуги</h2>
-            <table>
-                <thead>
-                    <tr>
-                        <th>Назва послуги</th>
-                        <th>Легкові авто (R13–R16)</th>
-                        <th>Кросовери / Позашляховики (R17–R20)</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Комплексний шиномонтаж (4 колеса)</td>
-                        <td>800 грн</td>
-                        <td>1200 грн</td>
-                    </tr>
-                    <tr>
-                        <td>Балансування коліс (4 шт.)</td>
-                        <td>320 грн</td>
-                        <td>480 грн</td>
-                    </tr>
-                    <tr>
-                        <td>Ремонт проколу шини</td>
-                        <td>250 грн</td>
-                        <td>300 грн</td>
-                    </tr>
-                    <tr>
-                        <td>Сезонне зберігання шин (1 місяць)</td>
-                        <td>150 грн</td>
-                        <td>200 грн</td>
-                    </tr>
-                </tbody>
-            </table>
-            <p><a href="booking.html">Розрахувати точну вартість та замовити</a></p>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Назва послуги</th>
+                            <th>Легкові авто (R13–R16)</th>
+                            <th>Кросовери / Позашляховики (R17–R20)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Комплексний шиномонтаж (4 колеса)</td>
+                            <td>800 грн</td>
+                            <td>1200 грн</td>
+                        </tr>
+                        <tr>
+                            <td>Балансування коліс (4 шт.)</td>
+                            <td>320 грн</td>
+                            <td>480 грн</td>
+                        </tr>
+                        <tr>
+                            <td>Ремонт проколу шини</td>
+                            <td>250 грн</td>
+                            <td>300 грн</td>
+                        </tr>
+                        <tr>
+                            <td>Сезонне зберігання шин (1 місяць)</td>
+                            <td>150 грн</td>
+                            <td>200 грн</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p><a href="booking.html" class="btn">Розрахувати точну вартість</a></p>
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2026 WheelMaster. Усі права захищено.</p>
-        <nav>
-            <a href="index.html">Головна</a> |
-            <a href="booking.html">Калькулятор та запис</a> |
-            <a href="contacts.html">Контакти</a>
-        </nav>
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 WheelMaster. Усі права захищено.</p>
+            <nav>
+                <a href="index.html">Головна</a> |
+                <a href="booking.html">Калькулятор та запис</a> |
+                <a href="contacts.html">Контакти</a>
+            </nav>
+        </div>
     </footer>
 
 </body>

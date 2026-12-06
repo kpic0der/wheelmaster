@@ -1,0 +1,146 @@
+.hero {
+    background-color: #E9ECEF;
+    padding: 40px 25px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.card {
+    background-color: #FFFFFF;
+    border: 1px solid #DEE2E6;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.dark-card {
+    background-color: #212529;
+    color: #FFFFFF;
+}
+
+.dark-card h2 {
+    color: #FFFFFF;
+}
+
+.dark-card a {
+    color: #FF6B00;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #FF6B00;
+    color: #FFFFFF;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background-color: #E05E00;
+    color: #FFFFFF;
+}
+
+.btn-secondary {
+    background-color: #6C757D;
+}
+
+.btn-secondary:hover {
+    background-color: #5A6268;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    margin-bottom: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+}
+
+th, td {
+    border: 1px solid #DEE2E6;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+th {
+    background-color: #212529;
+    color: #FFFFFF;
+}
+
+tr:nth-child(even) {
+    background-color: #F2F4F6;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.styled-form input[type="text"],
+.styled-form input[type="tel"],
+.styled-form input[type="email"],
+.styled-form input[type="date"],
+.styled-form input[type="time"],
+.styled-form select,
+.styled-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #CED4DA;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.checkbox-list li {
+    margin-bottom: 8px;
+}
+
+.checkbox-list label {
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.price-box {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    background-color: #FFF3E6;
+    border: 1px solid #FF6B00;
+    padding: 12px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.error-hint {
+    display: none;
+    color: #DC3545;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.styled-form input:not(:placeholder-shown):invalid,
+.styled-form textarea:not(:placeholder-shown):invalid {
+    border-color: #DC3545;
+    background-color: #FFF8F8;
+}
+
+.styled-form input:not(:placeholder-shown):invalid + .error-hint,
+.styled-form textarea:not(:placeholder-shown):invalid + .error-hint {
+    display: block;
+}
+
+.styled-form input:not(:placeholder-shown):valid {
+    border-color: #28A745;
+}

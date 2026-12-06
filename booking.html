@@ -4,102 +4,117 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Калькулятор та онлайн-запис — WheelMaster</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <header>
-        <a href="index.html">
-            <img src="images/logo.jpg" alt="Логотип сервісу WheelMaster" width="50">
-            <span>WheelMaster</span>
-        </a>
-        <nav>
-            <ul>
-                <li><a href="index.html">Головна</a></li>
-                <li><a href="booking.html">Калькулятор та запис</a></li>
-                <li><a href="contacts.html">Контакти</a></li>
-            </ul>
-        </nav>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <img src="images/logo.jpg" alt="Логотип сервісу WheelMaster" width="40">
+                <span>WheelMaster</span>
+            </a>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="burger-btn">&#9776;</label>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="booking.html" class="active">Калькулятор та запис</a></li>
+                    <li><a href="contacts.html">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
+    <main class="container">
         <h1>Розрахунок вартості та онлайн-запис</h1>
 
-        <section>
-            <h2>Калькулятор вартості послуг</h2>
-            <form id="calc-form">
-                <p>
-                    <label for="car-type">Тип автомобіля:</label><br>
-                    <select id="car-type" name="car-type">
-                        <option value="sedan">Легковий автомобіль</option>
-                        <option value="suv">Кросовер / Позашляховик</option>
-                    </select>
-                </p>
+        <div class="two-columns">
+            <section class="card">
+                <h2>Калькулятор вартості послуг</h2>
+                <form id="calc-form" class="styled-form">
+                    <div class="form-group">
+                        <label for="car-type">Тип автомобіля:</label>
+                        <select id="car-type" name="car-type">
+                            <option value="sedan">Легковий автомобіль</option>
+                            <option value="suv">Кросовер / Позашляховик</option>
+                        </select>
+                    </div>
 
-                <p>
-                    <label for="wheel-radius">Радіус коліс:</label><br>
-                    <select id="wheel-radius" name="wheel-radius">
-                        <option value="r13">R13 – R14</option>
-                        <option value="r15">R15 – R16</option>
-                        <option value="r17">R17 – R18</option>
-                        <option value="r19">R19 – R20</option>
-                    </select>
-                </p>
+                    <div class="form-group">
+                        <label for="wheel-radius">Радіус коліс:</label>
+                        <select id="wheel-radius" name="wheel-radius">
+                            <option value="r13">R13 – R14</option>
+                            <option value="r15">R15 – R16</option>
+                            <option value="r17">R17 – R18</option>
+                            <option value="r19">R19 – R20</option>
+                        </select>
+                    </div>
 
-                <p>Додаткові послуги:</p>
-                <ul>
-                    <li>
-                        <label>
-                            <input type="checkbox" name="extra" value="balancing"> Балансування коліс (+300 грн)
-                        </label>
-                    </li>
-                    <li>
-                        <label>
-                            <input type="checkbox" name="extra" value="wash"> Технологічна мийка коліс (+150 грн)
-                        </label>
-                    </li>
-                    <li>
-                        <label>
-                            <input type="checkbox" name="extra" value="bags"> Пакування гуми в пакети (+100 грн)
-                        </label>
-                    </li>
-                </ul>
+                    <div class="form-group">
+                        <p><strong>Додаткові послуги:</strong></p>
+                        <ul class="checkbox-list">
+                            <li>
+                                <label>
+                                    <input type="checkbox" name="extra" value="balancing"> Балансування коліс (+300 грн)
+                                </label>
+                            </li>
+                            <li>
+                                <label>
+                                    <input type="checkbox" name="extra" value="wash"> Технологічна мийка коліс (+150 грн)
+                                </label>
+                            </li>
+                            <li>
+                                <label>
+                                    <input type="checkbox" name="extra" value="bags"> Пакування гуми в пакети (+100 грн)
+                                </label>
+                            </li>
+                        </ul>
+                    </div>
 
-                <p><strong>Попередня вартість: <span id="total-price">0</span> грн</strong></p>
-                <button type="reset">Скинути параметри</button>
-            </form>
-        </section>
+                    <p class="price-box">Попередня вартість: <span id="total-price">0</span> грн</p>
+                    <button type="reset" class="btn btn-secondary">Скинути параметри</button>
+                </form>
+            </section>
 
-        <section>
-            <h2>Форма онлайн-запису</h2>
-            <form id="booking-form" action="#" method="post">
-                <p>
-                    <label for="client-name">Ваше ім'я:</label><br>
-                    <input type="text" id="client-name" name="client-name" placeholder="Введіть ім'я" required>
-                </p>
-                <p>
-                    <label for="client-phone">Номер телефону:</label><br>
-                    <input type="tel" id="client-phone" name="client-phone" placeholder="+380XXXXXXXXX" required>
-                </p>
-                <p>
-                    <label for="visit-date">Бажана дата:</label><br>
-                    <input type="date" id="visit-date" name="visit-date" required>
-                </p>
-                <p>
-                    <label for="visit-time">Бажаний час:</label><br>
-                    <input type="time" id="visit-time" name="visit-time" required>
-                </p>
-                <button type="submit">Відправити заявку</button>
-            </form>
-        </section>
+            <section class="card">
+                <h2>Форма онлайн-запису</h2>
+                <form id="booking-form" class="styled-form" action="#" method="post">
+                    <div class="form-group">
+                        <label for="client-name">Ваше ім'я *</label>
+                        <input type="text" id="client-name" name="client-name" placeholder="Введіть ім'я" minlength="2" required>
+                        <span class="error-hint">Введіть щонайменше 2 символи</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="client-phone">Номер телефону *</label>
+                        <input type="tel" id="client-phone" name="client-phone" placeholder="+380XXXXXXXXX" pattern="[+0-9]{10,13}" required>
+                        <span class="error-hint">Формат: +380XXXXXXXXX (10–13 цифр)</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="visit-date">Бажана дата *</label>
+                        <input type="date" id="visit-date" name="visit-date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="visit-time">Бажаний час *</label>
+                        <input type="time" id="visit-time" name="visit-time" required>
+                    </div>
+                    <button type="submit" class="btn">Відправити заявку</button>
+                </form>
+            </section>
+        </div>
     </main>
 
-    <footer>
-        <p>&copy; 2026 WheelMaster. Усі права захищено.</p>
-        <nav>
-            <a href="index.html">Головна</a> |
-            <a href="booking.html">Калькулятор та запис</a> |
-            <a href="contacts.html">Контакти</a>
-        </nav>
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 WheelMaster. Усі права захищено.</p>
+            <nav>
+                <a href="index.html">Головна</a> |
+                <a href="booking.html">Калькулятор та запис</a> |
+                <a href="contacts.html">Контакти</a>
+            </nav>
+        </div>
     </footer>
 
 </body>
