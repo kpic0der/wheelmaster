@@ -15,6 +15,8 @@
                 <span>WheelMaster</span>
             </a>
 
+            <button type="button" id="theme-toggle" class="btn btn-small">Змінити тему</button>
+
             <input type="checkbox" id="menu-toggle" class="menu-toggle">
             <label for="menu-toggle" class="burger-btn">&#9776;</label>
 
@@ -51,6 +53,12 @@
                     <p>Фіксований прайс без прихованих доплат на місці після завершення робіт.</p>
                 </li>
             </ul>
+
+            <button type="button" id="toggle-more-btn" class="btn btn-secondary">Показати більше</button>
+            <div id="more-info" class="card hidden-block">
+                <h3>Додаткова інформація про сервіс</h3>
+                <p>Ми використовуємо німецькі балансувальні стенди Hofmann та надаємо 14 днів гарантії на всі виконані роботи. Також ви можете залишити сезонний комплект гуми на нашому охоронюваному складі.</p>
+            </div>
         </section>
 
         <section>
@@ -94,7 +102,7 @@
 
     <footer class="site-footer">
         <div class="container">
-            <p>&copy; 2026 WheelMaster. Усі права захищено.</p>
+            <p>&copy; 2026 WheelMaster. Усі права захищено. Поточна дата: <span id="current-date"></span></p>
             <nav>
                 <a href="index.html">Головна</a> |
                 <a href="booking.html">Калькулятор та запис</a> |
@@ -103,5 +111,6 @@
         </div>
     </footer>
 
+    <script src="./js/main.js"></script>
 </body>
 </html>

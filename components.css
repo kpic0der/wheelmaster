@@ -144,3 +144,75 @@ tr:nth-child(even) {
 .styled-form input:not(:placeholder-shown):valid {
     border-color: #28A745;
 }
+
+.btn-small {
+    padding: 8px 14px;
+    font-size: 14px;
+}
+
+.hidden-block {
+    display: none;
+    margin-top: 15px;
+}
+
+.main-nav a.js-nav-hover {
+    background-color: #FF6B00;
+    color: #FFFFFF !important;
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+body.dark-theme {
+    background-color: #121417;
+    color: #E9ECEF;
+}
+
+body.dark-theme h1,
+body.dark-theme h2,
+body.dark-theme h3 {
+    color: #FFFFFF;
+}
+
+body.dark-theme .hero {
+    background-color: #2B3035;
+}
+
+body.dark-theme .card,
+body.dark-theme table {
+    background-color: #1E2227;
+    border-color: #343A40;
+    color: #E9ECEF;
+}
+
+body.dark-theme tr:nth-child(even) {
+    background-color: #262B31;
+}
+
+body.dark-theme .price-box {
+    background-color: #2B3035;
+    color: #FFFFFF;
+}
+
+.styled-form input.input-error,
+.styled-form textarea.input-error {
+    border: 2px solid #DC3545;
+    background-color: #FFF5F5;
+}
+
+.error-text {
+    display: block;
+    color: #DC3545;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.success-box {
+    display: none;
+    margin-top: 15px;
+    padding: 12px;
+    background-color: #D4EDDA;
+    border: 1px solid #28A745;
+    color: #155724;
+    border-radius: 5px;
+    font-weight: bold;
+}

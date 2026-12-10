@@ -15,6 +15,8 @@
                 <span>WheelMaster</span>
             </a>
 
+            <button type="button" id="theme-toggle" class="btn btn-small">Змінити тему</button>
+
             <input type="checkbox" id="menu-toggle" class="menu-toggle">
             <label for="menu-toggle" class="burger-btn">&#9776;</label>
 
@@ -49,30 +51,31 @@
         <section class="card">
             <h2>Зворотний зв'язок</h2>
             <p>Маєте запитання? Напишіть нам, і адміністратор зв'яжеться з вами.</p>
-            <form id="feedback-form" class="styled-form" action="#" method="post">
+            <form id="feedback-form" class="styled-form" novalidate>
                 <div class="form-group">
                     <label for="feedback-name">Ваше ім'я *</label>
-                    <input type="text" id="feedback-name" name="feedback-name" minlength="2" required>
-                    <span class="error-hint">Введіть щонайменше 2 символи</span>
+                    <input type="text" id="feedback-name" name="feedback-name" placeholder="Мінімум 3 символи">
+                    <span class="error-text" id="err-feedback-name"></span>
                 </div>
                 <div class="form-group">
                     <label for="feedback-email">Ваш Email *</label>
-                    <input type="email" id="feedback-email" name="feedback-email" placeholder="example@mail.com" required>
-                    <span class="error-hint">Введіть коректну адресу електронної пошти</span>
+                    <input type="email" id="feedback-email" name="feedback-email" placeholder="example@mail.com">
+                    <span class="error-text" id="err-feedback-email"></span>
                 </div>
                 <div class="form-group">
                     <label for="feedback-message">Повідомлення *</label>
-                    <textarea id="feedback-message" name="feedback-message" rows="4" minlength="5" required></textarea>
-                    <span class="error-hint">Повідомлення має містити мінімум 5 символів</span>
+                    <textarea id="feedback-message" name="feedback-message" rows="4" placeholder="Мінімум 10 символів"></textarea>
+                    <span class="error-text" id="err-feedback-message"></span>
                 </div>
                 <button type="submit" class="btn">Відправити</button>
+                <div id="feedback-result" class="success-box"></div>
             </form>
         </section>
     </main>
 
     <footer class="site-footer">
         <div class="container">
-            <p>&copy; 2026 WheelMaster. Усі права захищено.</p>
+            <p>&copy; 2026 WheelMaster. Усі права захищено. Поточна дата: <span id="current-date"></span></p>
             <nav>
                 <a href="index.html">Головна</a> |
                 <a href="booking.html">Калькулятор та запис</a> |
@@ -81,5 +84,6 @@
         </div>
     </footer>
 
+    <script src="./js/main.js"></script>
 </body>
 </html>

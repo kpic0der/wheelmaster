@@ -15,6 +15,8 @@
                 <span>WheelMaster</span>
             </a>
 
+            <button type="button" id="theme-toggle" class="btn btn-small">Змінити тему</button>
+
             <input type="checkbox" id="menu-toggle" class="menu-toggle">
             <label for="menu-toggle" class="burger-btn">&#9776;</label>
 
@@ -46,10 +48,10 @@
                     <div class="form-group">
                         <label for="wheel-radius">Радіус коліс:</label>
                         <select id="wheel-radius" name="wheel-radius">
-                            <option value="r13">R13 – R14</option>
-                            <option value="r15">R15 – R16</option>
-                            <option value="r17">R17 – R18</option>
-                            <option value="r19">R19 – R20</option>
+                            <option value="r13">R13 – R14 (700 грн)</option>
+                            <option value="r15">R15 – R16 (800 грн)</option>
+                            <option value="r17">R17 – R18 (1000 грн)</option>
+                            <option value="r19">R19 – R20 (1200 грн)</option>
                         </select>
                     </div>
 
@@ -58,49 +60,52 @@
                         <ul class="checkbox-list">
                             <li>
                                 <label>
-                                    <input type="checkbox" name="extra" value="balancing"> Балансування коліс (+300 грн)
+                                    <input type="checkbox" name="extra" value="300"> Балансування коліс (+300 грн)
                                 </label>
                             </li>
                             <li>
                                 <label>
-                                    <input type="checkbox" name="extra" value="wash"> Технологічна мийка коліс (+150 грн)
+                                    <input type="checkbox" name="extra" value="150"> Технологічна мийка коліс (+150 грн)
                                 </label>
                             </li>
                             <li>
                                 <label>
-                                    <input type="checkbox" name="extra" value="bags"> Пакування гуми в пакети (+100 грн)
+                                    <input type="checkbox" name="extra" value="100"> Пакування гуми в пакети (+100 грн)
                                 </label>
                             </li>
                         </ul>
                     </div>
 
-                    <p class="price-box">Попередня вартість: <span id="total-price">0</span> грн</p>
+                    <p class="price-box">Попередня вартість: <span id="total-price">700</span> грн</p>
                     <button type="reset" class="btn btn-secondary">Скинути параметри</button>
                 </form>
             </section>
 
             <section class="card">
                 <h2>Форма онлайн-запису</h2>
-                <form id="booking-form" class="styled-form" action="#" method="post">
+                <form id="booking-form" class="styled-form" novalidate>
                     <div class="form-group">
                         <label for="client-name">Ваше ім'я *</label>
-                        <input type="text" id="client-name" name="client-name" placeholder="Введіть ім'я" minlength="2" required>
-                        <span class="error-hint">Введіть щонайменше 2 символи</span>
+                        <input type="text" id="client-name" name="client-name" placeholder="Введіть ім'я">
+                        <span class="error-text" id="err-client-name"></span>
                     </div>
                     <div class="form-group">
                         <label for="client-phone">Номер телефону *</label>
-                        <input type="tel" id="client-phone" name="client-phone" placeholder="+380XXXXXXXXX" pattern="[+0-9]{10,13}" required>
-                        <span class="error-hint">Формат: +380XXXXXXXXX (10–13 цифр)</span>
+                        <input type="tel" id="client-phone" name="client-phone" placeholder="+380XXXXXXXXX">
+                        <span class="error-text" id="err-client-phone"></span>
                     </div>
                     <div class="form-group">
                         <label for="visit-date">Бажана дата *</label>
-                        <input type="date" id="visit-date" name="visit-date" required>
+                        <input type="date" id="visit-date" name="visit-date">
+                        <span class="error-text" id="err-visit-date"></span>
                     </div>
                     <div class="form-group">
                         <label for="visit-time">Бажаний час *</label>
-                        <input type="time" id="visit-time" name="visit-time" required>
+                        <input type="time" id="visit-time" name="visit-time">
+                        <span class="error-text" id="err-visit-time"></span>
                     </div>
                     <button type="submit" class="btn">Відправити заявку</button>
+                    <div id="booking-result" class="success-box"></div>
                 </form>
             </section>
         </div>
@@ -108,7 +113,7 @@
 
     <footer class="site-footer">
         <div class="container">
-            <p>&copy; 2026 WheelMaster. Усі права захищено.</p>
+            <p>&copy; 2026 WheelMaster. Усі права захищено. Поточна дата: <span id="current-date"></span></p>
             <nav>
                 <a href="index.html">Головна</a> |
                 <a href="booking.html">Калькулятор та запис</a> |
@@ -117,5 +122,6 @@
         </div>
     </footer>
 
+    <script src="./js/main.js"></script>
 </body>
 </html>
